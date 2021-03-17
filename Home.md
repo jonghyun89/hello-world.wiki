@@ -11,7 +11,6 @@
 public class helloworld {
 	public static void main(String[] args) {
 		System.out.println("sang one jon jal");
-		System.out.println("sang one angel");
 	}
 }
 '''
